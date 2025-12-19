@@ -1,0 +1,144 @@
+header{
+    background-color: pink;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 5.5%;
+
+
+    height: 30px;
+}
+
+body{
+    box-sizing: border-box;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    margin: 0px;
+}
+
+.nav li{
+    display: inline-block;
+    padding: 10px 20px;
+    margin-left: 10px;
+    margin-right: 0px;
+    font-size: 19px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: black;
+}
+.nav a:hover {
+    color: white;
+
+    transition: all 0.4s ease 0s;
+}
+
+.myPic{
+    width: 400px;
+    height: 400px;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    border: 1px solid grey;
+    box-shadow: 10px 10px 15px gray;
+    
+}
+
+.hero{
+    text-align: center;
+
+}
+
+.hero p{
+    font-size: 30px;
+}
+
+.details{
+    font-size: 20px;
+    border: 1.75px solid rgba(173, 165, 165, 0.712);
+    padding: 10px;
+    border-radius: 25px;
+    box-shadow: 10px 10px 15px gray;
+    width: auto;
+}
+
+.details li{
+    list-style: none;
+}
+
+.body-section{
+    text-align: center;
+    background-color: pink;
+    border-radius: 50px;
+    padding: 20px;
+}
+
+.footer{
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+    background-color: pink;
+    
+}
+
+#top{
+    text-align: right;
+    margin-right: 20px;
+    margin-bottom: 10px;
+}
+#top a{
+    text-decoration: none;
+    font-size: 15px;
+    color: black;
+}
+#top a:hover{
+    color: purple;
+    font-weight: bolder;
+}
+
+.body-section p{
+    font-size: 20px;
+}
+
+.connect img{
+    height: 50px;
+    width: 50px;
+    border-radius: 25px;;
+}
+
+.connect li{
+    display: inline-block;
+    margin: 20px;
+}
+
+.connect a{
+    text-decoration: none;
+    color: rgb(73, 4, 4);
+    font-size: 20px;
+}
+
+.connect a:hover{
+    color: purple;
+    font-weight: bolder;
+}
+
+.project{
+    text-align: center;
+    background-color: white;
+    margin-top: 5px;
+    margin-bottom: 7px;
+    padding: 20px;
+    margin-left: 50px;
+    margin-right: 50px;
+    border-radius: 50px;
+    box-shadow: 10px 25px 55px black;
+}
+
+button{
+    font-size: 20px;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 15px;
+    cursor: pointer;
+    background-color: pink;
+}
